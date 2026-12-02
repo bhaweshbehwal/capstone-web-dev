@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 360" role="img" aria-label="course-music">
+  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7c3aed"/><stop offset="1" stop-color="#be185d"/></linearGradient></defs>
+  <rect width="600" height="360" fill="url(#g)"/>
+  <circle cx="520" cy="60" r="90" fill="#fff" opacity=".12"/>
+  <circle cx="60" cy="320" r="70" fill="#fff" opacity=".10"/>
+  <g fill="#fff"><ellipse cx="220" cy="250" rx="34" ry="26"/><rect x="246" y="110" width="12" height="140"/>
+  <ellipse cx="360" cy="230" rx="34" ry="26"/><rect x="386" y="90" width="12" height="140"/><path d="M246 110l152-20v36l-152 20z"/></g>
+  <g stroke="#fff" stroke-width="6" stroke-linecap="round" opacity=".6"><path d="M80 300v-30M110 300v-60M140 300v-40M470 300v-50M500 300v-70M530 300v-30"/></g>
+</svg>
